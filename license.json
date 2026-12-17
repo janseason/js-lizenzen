@@ -1,0 +1,38 @@
+{
+  "info": "JS Lizenzliste – enthält nur Fingerabdrücke, keine Keys.",
+  "updated": "2026-12-17 12:11",
+  "products": {
+    "stl-lr": {
+      "latest": "0.4.0",
+      "min_version": "0.4.0"
+    },
+    "stl-resolve": {
+      "latest": "0.4.0",
+      "min_version": "0.4.0"
+    }
+  },
+  "keys": {
+    "bb957d483a1698349b3be2bad70e914c": {
+      "id": "JAN-001",
+      "products": [
+        "stl-lr",
+        "stl-resolve"
+      ],
+      "active": true
+    },
+    "22197914ae308a13289663202f57caed": {
+      "id": "B1-001",
+      "products": [
+        "stl-lr"
+      ],
+      "active": true
+    },
+    "b59931fce7dd90ebb49557023a9590ad": {
+      "id": "B1-002",
+      "products": [
+        "stl-lr"
+      ],
+      "active": true
+    }
+  }
+}
